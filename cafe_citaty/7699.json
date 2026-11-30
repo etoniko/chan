@@ -1,0 +1,43 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7699,
+      "date": "2026-11-30T13:25:09.000Z",
+      "title": "Лиссабон Португалия",
+      "description": "📍Лиссабон, Португалия🇵🇹",
+      "text": "📍Лиссабон, Португалия🇵🇹",
+      "html": "📍Лиссабон, Португалия🇵🇹",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/bvr2e6x1.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/bxo6u0hd.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/twkd6zds.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/jero47zn.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/rbieq8of.jpg"
+        }
+      ],
+      "msgs": [
+        7699,
+        7700,
+        7701,
+        7702,
+        7703
+      ]
+    }
+  ]
+}
