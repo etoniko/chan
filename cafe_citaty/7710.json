@@ -1,0 +1,20 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7710,
+      "date": "2026-12-01T09:35:13.000Z",
+      "title": "Пост 7710",
+      "description": "🤍⛄️",
+      "text": "🤍⛄️",
+      "html": "🤍⛄️",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/7170b7k6.mp4"
+        }
+      ]
+    }
+  ]
+}
