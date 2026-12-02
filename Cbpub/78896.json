@@ -1,0 +1,28 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 78896,
+      "date": "2026-12-02T18:27:49.000Z",
+      "title": "Грязнулька",
+      "description": "Грязнулька",
+      "text": "Грязнулька",
+      "html": "Грязнулька",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/0kzia70o.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/gtco7gpp.mp4"
+        }
+      ],
+      "msgs": [
+        78896,
+        78897
+      ]
+    }
+  ]
+}
