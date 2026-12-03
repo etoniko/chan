@@ -1,0 +1,20 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 78907,
+      "date": "2026-12-03T06:01:50.000Z",
+      "title": "Бабка легенда",
+      "description": "Бабка легенда",
+      "text": "Бабка легенда",
+      "html": "Бабка легенда",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/slsotaeo.mp4"
+        }
+      ]
+    }
+  ]
+}
