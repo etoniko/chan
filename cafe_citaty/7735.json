@@ -1,0 +1,48 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7735,
+      "date": "2026-12-04T13:45:11.000Z",
+      "title": "Санторини Греция",
+      "description": "📍Санторини, Греция 🇬🇷",
+      "text": "📍Санторини, Греция 🇬🇷",
+      "html": "📍Санторини, Греция 🇬🇷",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/y00s52bg.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/s4ds00jd.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/n71b3p11.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/jdfqiyy9.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/gv9rjbkw.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/opm69qg4.jpg"
+        }
+      ],
+      "msgs": [
+        7735,
+        7736,
+        7737,
+        7738,
+        7739,
+        7740
+      ]
+    }
+  ]
+}
