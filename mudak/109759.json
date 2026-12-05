@@ -1,0 +1,58 @@
+{
+  "username": "mudak",
+  "title": "MDK",
+  "posts": [
+    {
+      "id": 109759,
+      "date": "2026-12-05T15:22:14.000Z",
+      "title": "Зумеры узнали о PSP",
+      "description": "Зумеры узнали о PSP",
+      "text": "Зумеры узнали о PSP",
+      "html": "Зумеры узнали о PSP",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/ly6ca2f1.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/lszuu9ku.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/ga7l1egt.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/6g5xqsn5.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/1sn99nnp.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/u05tf3n8.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/tdxzqexo.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/qaby4er1.jpg"
+        }
+      ],
+      "msgs": [
+        109759,
+        109760,
+        109761,
+        109762,
+        109763,
+        109764,
+        109765,
+        109766
+      ]
+    }
+  ]
+}
