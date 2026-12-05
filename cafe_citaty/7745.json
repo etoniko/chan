@@ -1,0 +1,48 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7745,
+      "date": "2026-12-05T09:35:07.000Z",
+      "title": "Нью-Йорк зимой",
+      "description": "Нью-Йорк зимой ⛄️",
+      "text": "Нью-Йорк зимой ⛄️",
+      "html": "Нью-Йорк зимой ⛄️",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/frr3z75n.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/ix7y706c.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/9w8odlnz.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/ftiattxg.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/bhboyx30.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/5zbioh1t.jpg"
+        }
+      ],
+      "msgs": [
+        7745,
+        7746,
+        7747,
+        7748,
+        7749,
+        7750
+      ]
+    }
+  ]
+}
