@@ -1,0 +1,20 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 78978,
+      "date": "2026-12-05T11:39:11.000Z",
+      "title": "Польский юмор",
+      "description": "Польский юмор",
+      "text": "Польский юмор",
+      "html": "Польский юмор",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/2qwmbma3.mp4"
+        }
+      ]
+    }
+  ]
+}
