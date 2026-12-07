@@ -1,0 +1,48 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7765,
+      "date": "2026-12-07T09:25:07.000Z",
+      "title": "Прага Чехия",
+      "description": "📍Прага, Чехия",
+      "text": "📍Прага, Чехия",
+      "html": "📍Прага, Чехия",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/7m5hh4a2.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/01xj5m90.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/glhewdsw.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/jblz24l1.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/kxttajs2.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/yyj0pe7t.jpg"
+        }
+      ],
+      "msgs": [
+        7765,
+        7766,
+        7767,
+        7768,
+        7769,
+        7770
+      ]
+    }
+  ]
+}
