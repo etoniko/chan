@@ -1,0 +1,33 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7774,
+      "date": "2026-12-07T17:35:15.000Z",
+      "title": "Пост 7774",
+      "description": "",
+      "text": "",
+      "html": "",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/1jzwkcu2.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/jcvcfytf.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/1qleeg84.jpg"
+        }
+      ],
+      "msgs": [
+        7774,
+        7775,
+        7776
+      ]
+    }
+  ]
+}
