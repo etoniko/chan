@@ -1,0 +1,33 @@
+{
+  "username": "mudak",
+  "title": "MDK",
+  "posts": [
+    {
+      "id": 109863,
+      "date": "2026-12-09T15:11:43.000Z",
+      "title": "Киберпанк 2026",
+      "description": "Киберпанк 2026",
+      "text": "Киберпанк 2026",
+      "html": "Киберпанк 2026",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/cowv6t4k.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/241kgc6l.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/t20q42lv.jpg"
+        }
+      ],
+      "msgs": [
+        109863,
+        109864,
+        109865
+      ]
+    }
+  ]
+}
