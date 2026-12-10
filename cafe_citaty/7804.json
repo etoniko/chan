@@ -1,0 +1,48 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7804,
+      "date": "2026-12-10T17:35:07.000Z",
+      "title": "зима в Лондоне",
+      "description": "зима в Лондоне ❄️",
+      "text": "зима в Лондоне ❄️",
+      "html": "зима в Лондоне ❄️",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/wrzipr27.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/2zn7an1m.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/aj6q8zin.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/ubklfsky.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/0y97bz9e.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/yjbilttt.jpg"
+        }
+      ],
+      "msgs": [
+        7804,
+        7805,
+        7806,
+        7807,
+        7808,
+        7809
+      ]
+    }
+  ]
+}
