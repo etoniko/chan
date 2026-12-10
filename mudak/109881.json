@@ -1,0 +1,20 @@
+{
+  "username": "mudak",
+  "title": "MDK",
+  "posts": [
+    {
+      "id": 109881,
+      "date": "2026-12-10T09:30:25.000Z",
+      "title": "Вопрос дня",
+      "description": "Вопрос дня",
+      "text": "Вопрос дня",
+      "html": "Вопрос дня",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/vm0rbu68.jpg"
+        }
+      ]
+    }
+  ]
+}
