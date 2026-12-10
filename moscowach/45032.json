@@ -1,0 +1,48 @@
+{
+  "username": "moscowach",
+  "title": "Москвач • Новости Москвы",
+  "posts": [
+    {
+      "id": 45032,
+      "date": "2026-12-10T19:41:20.000Z",
+      "title": "Москва-Сити готовится к Новому году.",
+      "description": "🌃 Москва-Сити готовится к Новому году. Видео: kary_noss",
+      "text": "🌃 Москва-Сити готовится к Новому году.\n\nВидео: kary_noss",
+      "html": "🌃 Москва-Сити готовится к Новому году.<br><br><i>Видео: kary_noss</i>",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/trb5392h.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/cjky0kcr.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/dm58dsd9.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/a0mm6u7r.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/zl6q90fh.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/pxz8s4p3.jpg"
+        }
+      ],
+      "msgs": [
+        45032,
+        45033,
+        45034,
+        45035,
+        45036,
+        45037
+      ]
+    }
+  ]
+}
