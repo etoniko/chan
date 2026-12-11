@@ -1,0 +1,53 @@
+{
+  "username": "mudak",
+  "title": "MDK",
+  "posts": [
+    {
+      "id": 109941,
+      "date": "2026-12-11T12:05:00.000Z",
+      "title": "Чей коллектив",
+      "description": "Чей коллектив?",
+      "text": "Чей коллектив?",
+      "html": "Чей коллектив?",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/dtw5o4l7.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/0e5jlrty.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/31tzcbnm.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/c0ktdipx.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/p9eli1st.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/d51r84ho.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/lbpyfg6h.jpg"
+        }
+      ],
+      "msgs": [
+        109941,
+        109942,
+        109943,
+        109944,
+        109945,
+        109946,
+        109947
+      ]
+    }
+  ]
+}
