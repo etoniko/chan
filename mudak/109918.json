@@ -1,0 +1,20 @@
+{
+  "username": "mudak",
+  "title": "MDK",
+  "posts": [
+    {
+      "id": 109918,
+      "date": "2026-12-11T01:29:33.000Z",
+      "title": "Анонсирована новая часть Dead Rising.",
+      "description": "⚡️Анонсирована новая часть Dead Rising. Выйдет в 2028 году",
+      "text": "⚡️Анонсирована новая часть Dead Rising.\n\nВыйдет в 2028 году",
+      "html": "⚡️Анонсирована новая часть Dead Rising.<br><br>Выйдет в 2028 году",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/q9kwgz8m.jpg"
+        }
+      ]
+    }
+  ]
+}
