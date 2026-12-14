@@ -1,0 +1,43 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7844,
+      "date": "2026-12-14T17:35:12.000Z",
+      "title": "Париж Франция",
+      "description": "📍Париж, Франция ❄️",
+      "text": "📍Париж, Франция ❄️",
+      "html": "📍Париж, Франция ❄️",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/pdntnrz3.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/4lm1homu.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/6rj8qdo0.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/tfz1tkdd.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/6v13yu0k.jpg"
+        }
+      ],
+      "msgs": [
+        7844,
+        7845,
+        7846,
+        7847,
+        7848
+      ]
+    }
+  ]
+}
