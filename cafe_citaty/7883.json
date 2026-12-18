@@ -1,0 +1,20 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7883,
+      "date": "2026-12-18T18:46:00.000Z",
+      "title": "мои две личности",
+      "description": "мои две личности",
+      "text": "мои две личности",
+      "html": "мои две личности",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/cdt6kd5y.jpg"
+        }
+      ]
+    }
+  ]
+}
