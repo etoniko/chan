@@ -1,0 +1,48 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7900,
+      "date": "2026-12-21T09:35:10.000Z",
+      "title": "Берлин Германия",
+      "description": "📍Берлин, Германия",
+      "text": "📍Берлин, Германия",
+      "html": "📍Берлин, Германия",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/xd3f47vo.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/eoq678kl.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/gy98tcf5.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/c3r1tpbm.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/oelxw65g.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/abibvrec.jpg"
+        }
+      ],
+      "msgs": [
+        7900,
+        7901,
+        7902,
+        7903,
+        7904,
+        7905
+      ]
+    }
+  ]
+}
