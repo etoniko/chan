@@ -1,0 +1,20 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7924,
+      "date": "2026-12-23T17:55:01.000Z",
+      "title": "вишлист",
+      "description": "вишлист",
+      "text": "вишлист",
+      "html": "вишлист",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/feeookdy.jpg"
+        }
+      ]
+    }
+  ]
+}
