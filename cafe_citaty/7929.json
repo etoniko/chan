@@ -1,0 +1,63 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7929,
+      "date": "2026-12-24T13:35:11.000Z",
+      "title": "Вена Австрия",
+      "description": "📍Вена, Австрия 🇦🇹",
+      "text": "📍Вена, Австрия 🇦🇹",
+      "html": "📍Вена, Австрия 🇦🇹",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/nqzkmmd5.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/835clcnv.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/4qf7zwx1.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/imtvkj6r.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/o64rujuw.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/hwn661km.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/3h43pvrs.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/kggpvrsu.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/lfr1jd9z.jpg"
+        }
+      ],
+      "msgs": [
+        7929,
+        7930,
+        7931,
+        7932,
+        7933,
+        7934,
+        7935,
+        7936,
+        7937
+      ]
+    }
+  ]
+}
