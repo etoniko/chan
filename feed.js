@@ -861,13 +861,16 @@
   }
 
   const KEEP = 5;
+  const PAGE = 12;
   let items = [];
   let end = 0;
   let syncing = false;
   let archiveState = 'idle';
   let moreState = 'idle';
   let feedNames = [];
-  const tipIds = new Map();
+  let channelMode = false;
+  let freshQueue = [];
+  let freshCursor = 0;
   const fetchedIds = new Set();
   const keyIndex = new Map();
 
@@ -990,50 +993,47 @@
   function loadJson(url) {
     return fetch(url, { cache: 'no-cache' }).then((res) => (res.ok ? res.json() : null));
   }
-  function mergePack(archive, extra) {
-    if (!extra || !Array.isArray(extra.posts)) return archive;
-    if (!archive) return extra;
-    const posts = [];
-    const seen = new Set();
-    extra.posts.concat(archive.posts || []).forEach((post) => {
-      const id = Number(post && post.id);
-      if (!post || seen.has(id)) return;
-      seen.add(id);
-      posts.push(post);
-    });
-    return Object.assign({}, archive, { posts: posts });
-  }
-  function postsPack(username, files) {
-    const posts = [];
-    const seen = new Set();
-    let title = username;
-    (files || []).forEach((file) => {
-      if (!file) return;
-      title = file.title || title;
-      (file.posts || []).forEach((post) => {
-        const id = Number(post && post.id);
-        if (!post || seen.has(id)) return;
-        seen.add(id);
-        posts.push(post);
+  function tipCandidates(username, tip) {
+    const out = [];
+    if (tip && Array.isArray(tip.items)) {
+      tip.items.forEach((item) => {
+        const id = Number(item && item.id);
+        if (Number.isFinite(id)) out.push({ username: username, id: id, date: item.date || '' });
       });
+      return out;
+    }
+    const ids = tip && Array.isArray(tip.ids) ? tip.ids : (tip && tip.id != null ? [tip.id] : []);
+    ids.forEach((raw) => {
+      const id = Number(raw);
+      if (Number.isFinite(id)) out.push({ username: username, id: id, date: '' });
     });
-    return posts.length ? { username: username, title: title, posts: posts } : null;
+    return out;
   }
-  function takeIds(username, count) {
-    const ids = tipIds.get(username) || [];
+  function freshOrder(a, b) {
+    const da = Date.parse(a.date || '') || 0;
+    const db = Date.parse(b.date || '') || 0;
+    if (da !== db) return db - da;
+    if (a.date && b.date) return b.id - a.id;
+    return String(a.username).localeCompare(String(b.username)) || b.id - a.id;
+  }
+  function takeFresh(count) {
     const picked = [];
-    for (let i = ids.length - 1; i >= 0 && picked.length < count; i -= 1) {
-      const key = username + '/' + ids[i];
+    while (freshCursor < freshQueue.length && picked.length < count) {
+      const item = freshQueue[freshCursor++];
+      const key = item.username + '/' + item.id;
       if (fetchedIds.has(key)) continue;
       fetchedIds.add(key);
-      picked.push(ids[i]);
+      picked.push(item);
     }
     return picked;
   }
-  function loadIds(username, ids) {
-    if (!ids.length) return Promise.resolve(null);
-    return Promise.all(ids.map((id) => loadJson('/' + encodeURIComponent(username) + '/' + id + '.json')))
-      .then((files) => postsPack(username, files));
+  function loadFresh(list) {
+    return Promise.all(list.map((item) => loadJson('/' + encodeURIComponent(item.username) + '/' + item.id + '.json')
+      .then((pack) => {
+        if (!pack || !Array.isArray(pack.posts)) return null;
+        const posts = pack.posts.filter((post) => String(post.id) === String(item.id));
+        return posts.length ? Object.assign({}, pack, { posts: posts }) : null;
+      }))).then((packsNow) => packsNow.filter(Boolean));
   }
   function loadArchive() {
     if (archiveState !== 'idle' || !feedNames.length) return;
@@ -1041,8 +1041,7 @@
     Promise.all(feedNames.map((username) => loadJson('/' + encodeURIComponent(username) + '.json')))
       .then((archives) => {
         const loaded = archives.filter((pack) => pack && Array.isArray(pack.posts));
-        packs = loaded;
-        if (!channel) fillHooks(null, loaded.reduce((sum, pack) => sum + pack.posts.length, 0));
+        if (!channel && !items.length) fillHooks(null, loaded.reduce((sum, pack) => sum + pack.posts.length, 0));
         addEntries(entriesFromPacks(loaded));
         archiveState = 'done';
         showLoaded();
@@ -1050,24 +1049,67 @@
       .catch(() => { archiveState = 'idle'; });
   }
   function pullMore() {
-    if (postId || archiveState === 'loading' || moreState === 'loading') return;
-    const jobs = [];
-    feedNames.forEach((username) => {
-      const ids = takeIds(username, 3);
-      if (ids.length) jobs.push(loadIds(username, ids));
-    });
-    if (!jobs.length) {
-      if (archiveState === 'idle') loadArchive();
+    if (postId || channelMode) return;
+    if (moreState === 'loading') return;
+    const picked = takeFresh(PAGE);
+    if (!picked.length) {
+      if (!items.length && archiveState === 'idle') loadArchive();
       return;
     }
     moreState = 'loading';
-    Promise.all(jobs).then((packsNow) => {
+    loadFresh(picked).then((packsNow) => {
       addEntries(entriesFromPacks(packsNow));
       moreState = 'idle';
+      if (!items.length) {
+        pullMore();
+        return;
+      }
       showLoaded();
     }).catch(() => { moreState = 'idle'; });
   }
+  function setQueueFromTips(tips) {
+    const all = [];
+    feedNames.forEach((username, index) => {
+      tipCandidates(username, tips[index]).forEach((item) => all.push(item));
+    });
+    all.sort(freshOrder);
+    freshQueue = all;
+    freshCursor = 0;
+  }
+  function loadChannelCatalog(username) {
+    channelMode = true;
+    return loadJson('/' + encodeURIComponent(username) + '.json').then((pack) => {
+      if (!pack || !Array.isArray(pack.posts)) {
+        channelMode = false;
+        return false;
+      }
+      packs = [pack];
+      const sortedPack = Object.assign({}, pack, {
+        posts: pack.posts.slice().sort((a, b) => (Date.parse(b.date || 0) || 0) - (Date.parse(a.date || 0) || 0))
+      });
+      addEntries(entriesFromPacks([sortedPack]));
+      archiveState = 'done';
+      showLoaded();
+      return true;
+    });
+  }
   function loadFeed() {
+    function loadGlobal() {
+      channelMode = false;
+      loadJson('/channels.json').then((manifest) => {
+        const entries = manifest && Array.isArray(manifest.channels) ? manifest.channels : [];
+        feedNames = entries.map((item) => (typeof item === 'string' ? item : item && item.username)).filter(Boolean);
+        archiveState = 'idle';
+        moreState = 'idle';
+        freshQueue = [];
+        freshCursor = 0;
+        fetchedIds.clear();
+        return Promise.all(feedNames.map((username) => loadJson('/' + encodeURIComponent(username) + '/tip.json')));
+      }).then((tips) => {
+        setQueueFromTips(tips);
+        pullMore();
+      }).catch(() => {});
+    }
     if (channel && postId) {
       feedNames = [channel];
       loadJson('/' + encodeURIComponent(channel) + '/' + encodeURIComponent(postId) + '.json').then((pack) => {
@@ -1088,23 +1130,14 @@
       }).catch(() => {});
       return;
     }
-    const namesJob = channel
-      ? Promise.resolve([channel])
-      : loadJson('/channels.json').then((manifest) => {
-          const entries = manifest && Array.isArray(manifest.channels) ? manifest.channels : [];
-          return entries.map((item) => (typeof item === 'string' ? item : item && item.username)).filter(Boolean);
-        });
-    namesJob.then((names) => {
-      feedNames = names;
-      return Promise.all(names.map((username) => loadJson('/' + encodeURIComponent(username) + '/tip.json').then((tip) => {
-        const ids = tip && Array.isArray(tip.ids) ? tip.ids : (tip && tip.id != null ? [tip.id] : []);
-        tipIds.set(username, ids.map(Number).filter((id) => Number.isFinite(id)));
-        return loadIds(username, takeIds(username, channel ? 8 : 3));
-      })));
-    }).then((fresh) => {
-      addEntries(entriesFromPacks(fresh));
-      showLoaded();
-    }).catch(() => {});
+    if (channel) {
+      feedNames = [channel];
+      loadChannelCatalog(channel).then((ok) => {
+        if (!ok) loadGlobal();
+      }).catch(() => { loadGlobal(); });
+      return;
+    }
+    loadGlobal();
   }
 
   loadFeed();
