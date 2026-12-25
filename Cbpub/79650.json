@@ -1,0 +1,20 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 79650,
+      "date": "2026-12-25T20:42:41.000Z",
+      "title": "Новогоднее",
+      "description": "Новогоднее",
+      "text": "Новогоднее",
+      "html": "Новогоднее",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/m3sm4gae.mp4"
+        }
+      ]
+    }
+  ]
+}
