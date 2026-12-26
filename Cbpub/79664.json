@@ -1,0 +1,28 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 79664,
+      "date": "2026-12-26T14:42:45.000Z",
+      "title": "Начинается zum1917bot",
+      "description": "Начинается 💩 @zum1917bot",
+      "text": "Начинается 💩 @zum1917bot",
+      "html": "Начинается 💩 <a href=\"/\">@zum1917bot</a>",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/746l1hqj.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/dlni0thc.jpg"
+        }
+      ],
+      "msgs": [
+        79664,
+        79665
+      ]
+    }
+  ]
+}
