@@ -2964,12 +2964,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chan.su/tsitaty_dnevniki_stikhi/9012/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://chan.su/tsitaty_dnevniki_stikhi/9013/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -3177,18 +3171,6 @@
     <loc>https://chan.su/cafe_citaty/</loc>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://chan.su/cafe_citaty/7891/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://chan.su/cafe_citaty/7892/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://chan.su/cafe_citaty/7893/</loc>
