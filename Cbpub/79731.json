@@ -1,0 +1,20 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 79731,
+      "date": "2026-12-28T09:01:28.000Z",
+      "title": "Джек-пот",
+      "description": "Джек-пот 🎰",
+      "text": "Джек-пот 🎰",
+      "html": "Джек-пот 🎰",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/7uazqrbb.mp4"
+        }
+      ]
+    }
+  ]
+}
