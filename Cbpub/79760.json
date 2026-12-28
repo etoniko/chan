@@ -1,0 +1,38 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 79760,
+      "date": "2026-12-28T18:04:28.000Z",
+      "title": "Нового года не будет",
+      "description": "Нового года не будет",
+      "text": "Нового года не будет",
+      "html": "Нового года не будет",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/d6j4vpkw.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/nammvj4b.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/wp7ees4w.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/4dtmnnly.mp4"
+        }
+      ],
+      "msgs": [
+        79760,
+        79761,
+        79762,
+        79763
+      ]
+    }
+  ]
+}
