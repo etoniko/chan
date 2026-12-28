@@ -1959,12 +1959,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chan.su/tachki/14182/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://chan.su/tachki/14183/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -3957,12 +3951,6 @@
     <loc>https://chan.su/cafe_citaty/</loc>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://chan.su/cafe_citaty/7899/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://chan.su/cafe_citaty/7900/</loc>
