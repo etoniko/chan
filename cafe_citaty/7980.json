@@ -1,0 +1,48 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 7980,
+      "date": "2026-12-29T09:35:12.000Z",
+      "title": "Осло Норвегия зимняя эстетика Скандинавии",
+      "description": "📍Осло, Норвегия — зимняя эстетика Скандинавии",
+      "text": "📍Осло, Норвегия — зимняя эстетика Скандинавии",
+      "html": "📍Осло, Норвегия — зимняя эстетика Скандинавии",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/tcdxqva7.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/mjqdeczv.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/8xbvwpup.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/fo9yid3x.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/jlfmttlu.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/u2f0mm41.jpg"
+        }
+      ],
+      "msgs": [
+        7980,
+        7981,
+        7982,
+        7983,
+        7984,
+        7985
+      ]
+    }
+  ]
+}
