@@ -2435,6 +2435,28 @@
           "path": "/media/c6wgg29r.mp4"
         }
       ]
+    },
+    {
+      "id": 79770,
+      "date": "2026-12-29T06:08:04.000Z",
+      "title": "Кто-то удивлен Я нет",
+      "description": "Кто-то удивлен ? Я нет",
+      "text": "Кто-то удивлен ? Я нет",
+      "html": "Кто-то удивлен ? Я нет",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/hkyd9qpv.jpg"
+        },
+        {
+          "type": "photo",
+          "path": "/media/woh94zn1.jpg"
+        }
+      ],
+      "msgs": [
+        79770,
+        79771
+      ]
     }
   ]
 }
