@@ -2681,6 +2681,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://chan.su/toporlive/211830/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://chan.su/moscowach/</loc>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
@@ -5481,6 +5487,12 @@
   </url>
   <url>
     <loc>https://chan.su/Cbpub/79854/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chan.su/Cbpub/79855/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
