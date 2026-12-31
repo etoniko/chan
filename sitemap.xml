@@ -11,12 +11,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chan.su/toporlive/211201/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://chan.su/toporlive/211202/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -6225,12 +6219,6 @@
     <loc>https://chan.su/cafe_citaty/</loc>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://chan.su/cafe_citaty/7939/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://chan.su/cafe_citaty/7940/</loc>
