@@ -1,0 +1,20 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 8007,
+      "date": "2027-01-01T11:22:11.000Z",
+      "title": "салаты спать",
+      "description": "салаты + спать",
+      "text": "салаты + спать",
+      "html": "салаты + спать",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/7ttiw5qp.jpg"
+        }
+      ]
+    }
+  ]
+}
