@@ -3663,6 +3663,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://chan.su/tachki/14386/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://chan.su/Cbpub/</loc>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
