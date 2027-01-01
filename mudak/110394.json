@@ -1,0 +1,20 @@
+{
+  "username": "mudak",
+  "title": "MDK",
+  "posts": [
+    {
+      "id": 110394,
+      "date": "2027-01-01T07:03:53.000Z",
+      "title": "Тихо мирно посидели",
+      "description": "Тихо, мирно посидели",
+      "text": "Тихо, мирно посидели",
+      "html": "Тихо, мирно посидели",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/nblnnbiz.mp4"
+        }
+      ]
+    }
+  ]
+}
