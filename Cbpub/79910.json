@@ -1,0 +1,43 @@
+{
+  "username": "Cbpub",
+  "title": "КБ",
+  "posts": [
+    {
+      "id": 79910,
+      "date": "2027-01-02T05:26:31.000Z",
+      "title": "США и Израиль совместно бомбят Иран",
+      "description": "США и Израиль совместно бомбят Иран",
+      "text": "США и Израиль совместно бомбят Иран",
+      "html": "США и Израиль совместно бомбят Иран",
+      "media": [
+        {
+          "type": "video",
+          "path": "/media/d952yoxu.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/c3z4e34c.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/7c8s2jtw.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/axezwcrd.mp4"
+        },
+        {
+          "type": "video",
+          "path": "/media/w2bf8jos.mp4"
+        }
+      ],
+      "msgs": [
+        79910,
+        79911,
+        79912,
+        79913,
+        79914
+      ]
+    }
+  ]
+}
