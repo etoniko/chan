@@ -1,0 +1,20 @@
+{
+  "username": "cafe_citaty",
+  "title": "Cafe дe Flore • Цитаты • Мемы",
+  "posts": [
+    {
+      "id": 8014,
+      "date": "2027-01-02T10:48:07.000Z",
+      "title": "мы",
+      "description": "мы?",
+      "text": "мы?",
+      "html": "мы?",
+      "media": [
+        {
+          "type": "photo",
+          "path": "/media/ndmbfyov.jpg"
+        }
+      ]
+    }
+  ]
+}
